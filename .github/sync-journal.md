@@ -5,9 +5,6 @@ Failures cannot appear remotely until a later successful upload. Only the latest
 
 | Local time | Event |
 |---|---|
-| 2026-11-11T10:04:27+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
-| 2026-11-11T10:04:38+01:00 | SUCCESS: verified GitHub main at b4fa312b3a0bd3733d952e5e0cf99c5c2c56fff7 |
-| 2026-11-12T00:00:27+01:00 | START: synchronization attempt |
 | 2026-11-12T00:00:30+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
 | 2026-11-12T00:09:32+01:00 | SUCCESS: verified GitHub main at 9b0e2fc1aba25e05b20c32801a288bd04ebfd3e2 |
 | 2026-11-13T00:05:55+01:00 | START: synchronization attempt |
@@ -105,3 +102,6 @@ Failures cannot appear remotely until a later successful upload. Only the latest
 | 2026-12-09T10:58:27+01:00 | SUCCESS: verified GitHub main at a9af87241602ebb7f9e887ce961923d61a78868d |
 | 2026-12-10T00:16:27+01:00 | START: synchronization attempt |
 | 2026-12-10T00:16:32+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
+| 2026-12-10T00:16:42+01:00 | SUCCESS: verified GitHub main at 3319d8e8dcad93148199e17347df6f3a0f836070 |
+| 2026-12-11T00:01:29+01:00 | START: synchronization attempt |
+| 2026-12-11T00:01:33+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
