@@ -5,9 +5,6 @@ Failures cannot appear remotely until a later successful upload. Only the latest
 
 | Local time | Event |
 |---|---|
-| 2026-11-16T00:14:28+01:00 | START: synchronization attempt |
-| 2026-11-16T00:14:28+01:00 | FAILED: upload not verified; details in laptop log |
-| 2026-11-16T07:06:09+01:00 | START: synchronization attempt |
 | 2026-11-16T07:06:10+01:00 | FAILED: upload not verified; details in laptop log |
 | 2026-11-16T12:19:07+01:00 | START: synchronization attempt |
 | 2026-11-16T12:19:08+01:00 | FAILED: upload not verified; details in laptop log |
@@ -105,3 +102,6 @@ Failures cannot appear remotely until a later successful upload. Only the latest
 | 2026-12-14T00:00:14+01:00 | SUCCESS: verified GitHub main at 154a9f234dffa82d2e2c14cfb34c8e15c8a3e179 |
 | 2026-12-15T11:01:53+01:00 | START: synchronization attempt |
 | 2026-12-15T11:02:05+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
+| 2026-12-15T11:02:17+01:00 | SUCCESS: verified GitHub main at 181c277d012e3c6cfdea3a5de2ff69ca286fb1d8 |
+| 2026-12-16T00:14:15+01:00 | START: synchronization attempt |
+| 2026-12-16T00:14:20+01:00 | PREPARED: snapshot for this attempt; visibility of this commit on GitHub confirms delivery |
